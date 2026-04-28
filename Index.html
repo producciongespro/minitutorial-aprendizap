@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfiles en AprendizUp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="main-header">
+        <div class="header-side">
+            <img src="img/Logo-mep.png" alt="Logo MEP" class="logo-left">
+        </div>
+        <div class="header-center">
+            <img src="img/logo-general.png" alt="Logo AprendizUp y personajes">
+        </div>
+
+        <div class="header-side">
+            <a href="https://aprendizup.mep.go.cr/" class="btn-rojo" target="_blank" rel="noopener noreferrer">
+                <img src="img/logoAprendizUp.png" alt="Abrir AprendizUp en nuevo sitio" class="logo-side">
+            </a>
+        </div>
+
+    </header>
+
+<main class="container">
+    <div class="layout-wrapper">
+        <nav class="tab" role="tablist">
+            <button class="tablinks" type="button" role="tab" aria-controls="Inicio" aria-selected="true" onclick="openCity(event, 'Inicio')" id="defaultOpen">Inicio</button>
+            <button class="tablinks" type="button" role="tab" aria-controls="Estudiante" aria-selected="false" onclick="openCity(event, 'Estudiante')">Estudiante</button>
+            <button class="tablinks" type="button" role="tab" aria-controls="Docente" aria-selected="false" onclick="openCity(event, 'Docente')">Docente</button>
+            <button class="tablinks" type="button" role="tab" aria-controls="Asesor" aria-selected="false" onclick="openCity(event, 'Asesor')">Asesor/Asesora</button>
+            <button class="tablinks" type="button" role="tab" aria-controls="Equipo" aria-selected="false" onclick="openCity(event, 'Equipo')">Equipo AprendizUp</button>
+        </nav>
+
+        <section class="content-view">
+            <div id="Inicio" class="tabcontent">
+                <h1>Interacción de las personas usuarias con la plataforma AprendizUp</h1>
+                <p>AprendizUp es una plataforma educativa que contiene un catálogo de enlaces a recursos digitales de aprendizaje (RDA), publicados en diversos sitios y plataformas web no necesariamente administrados por el MEP.</p>
+                <p>Para conocer la forma en que las personas usuarias interactúan con la plataforma y el sistema AprendizUp, selecciona uno de los perfiles en el menú lateral.</p>
+                <h3>Aspectos importantes que saber acerca de AprendizUp</h3>
+                <ul>
+                    <li>AprendizUp forma parte de la lista de plataformas educativas que conforman Mochila Digital.</li>
+                    <li>Para ingresar a su catálogo se requiere un registro a través de la dirección de correo electrónico institucional (MEP) y su contraseña.</li>
+                    <li>La plataforma posee dos perfiles según sea la persona usuaria docente o estudiante.</li>
+                    <li>
+                        Al ingresar a la plataforma, el sistema mostrará en la interfaz una lista de filtros para la búsqueda de recursos. En el caso del perfil docente la plataforma muestra un cuarto criterio de búsqueda <strong>(Aprendizaje)</strong> el cual no se encuentra en el perfil estudiante.
+                        <p>Este criterio correlaciona el recurso con la currícula propia de la asignatura.</p>
+                    </li>
+                    <li>Además, en el perfil docente, se agrega el botón para acceder a sugerencias de mediación.</li>
+                    <li>La incorporación de sugerencias de uso o mediación de los recursos en AprendizUp es uno de los elementos que le caracterizan y diferencian con relación a EducaTico además de la correlación curricular y la exclusividad de RDA, es decir, recursos que apoyan los procesos de enseñanza y aprendizaje (no administrativos o informativos).</li>
+                </ul>
+            </div>
+
+            <div id="Estudiante" class="tabcontent">
+                <h1>Las personas estudiantes</h1>
+                <h4>Solo pueden interactuar como persona usuaria buscando y explorando recursos en la plataforma.</h4>
+
+                <ul>
+                    <li>Acceden a la plataforma educativa AprendizUp a través de <a href="https://mochiladigital.mep.go.cr/app/" target="_blank" rel="noopener noreferrer"><strong>Mochila Digital</strong></a>.</li>
+                    <li>Inician sesión ingresando su dirección de correo electrónico institucional (MEP) y contraseña.</li>
+                    <li>En la interfaz de la plataforma realizan el proceso de búsqueda a través de 3 diferentes filtros:
+                        <ul>
+                            <li>Asignatura</li>
+                            <li>Nivel</li>
+                            <li>Palabras de búsqueda</li>
+                        </ul>
+                    </li>
+                    <li>Al seleccionar las opciones en cada filtro, la plataforma les mostrará la selección de recursos del catálogo AprendizUp donde podrán explorar cada recurso, descargar un código QR del mismo o reportarlo.</li>
+                </ul>
+            </div>
+
+
+
+            <div id="Docente" class="tabcontent">
+                 <h1>Las personas docentes</h1>
+                <h4>Tienes dos opciones de interacción.</h4>
+                <div class="submenu-buttons">
+                    <button onclick="showSubInfo('Docente', 'planeamiento')">Exploración de recursos</button>
+                    <button onclick="showSubInfo('Docente', 'capacitacion')">Gestor/Gestora de recursos</button>
+                </div>
+                <div id="subinfo-Docente" class="sub-display"><p class="placeholder-text">Seleccione una opción.</p></div>
+            </div>
+
+            <div id="Asesor" class="tabcontent">
+                <h1>Las personas asesoras (regionales o nacionales)</h1>
+                <h4>Tienes dos opciones</h4>
+                <div class="submenu-buttons">
+                    <button onclick="showSubInfo('Asesor', 'gestion')">Exploración de recursos</button>
+                    <button onclick="showSubInfo('Asesor', 'calendario')">Gestor/Gestora de recursos</button>
+                   
+                </div>
+                <div id="subinfo-Asesor" class="sub-display"><p class="placeholder-text">Seleccione una opción.</p></div>
+            </div>
+
+            <div id="Equipo" class="tabcontent">
+                <h1> El equipo AprendizUp</h1>
+                <h4>lo conforman todas las personas asesoras de asigntura en GESPRO y poseen 4 funciones</h4>
+                <div class="submenu-buttons">
+                    <button onclick="showSubInfo('Equipo', 'mision')">Gestor/Gestora de recursos</button>
+                    <button onclick="showSubInfo('Equipo', 'contacto')">Administrador/Administradora de la plataforma</button>
+                    <button onclick="showSubInfo('Equipo', 'atencion')">Persona acompañante de gestores de recursos</button>
+                    <button onclick="showSubInfo('Equipo', 'reporte')">Atención y seguimiento de reportes</button>
+                </div>
+                <div id="subinfo-Equipo" class="sub-display"><p class="placeholder-text">Seleccione una opción.</p></div>
+            </div>
+            
+        </section>
+    </div>
+</main>
+
+    <!-- PRIMERA
+
+<main class="container">
+    <div class="layout-wrapper">
+        <nav class="tab">
+            <button class="tablinks" onclick="openCity(event, 'Inicio')" id="defaultOpen">Inicio</button>
+            <button class="tablinks" onclick="event, openCity(event, 'Estudiante')">Estudiante</button>
+            <button class="tablinks" onclick="openCity(event, 'Docente')">Docente</button>
+            <button class="tablinks" onclick="openCity(event, 'Asesor')">Asesor/Asesora</button>
+            <button class="tablinks" onclick="openCity(event, 'Equipo')">Equipo AprendizUp</button>
+        </nav>
+
+        <section class="content-view">
+            <div id="Inicio" class="tabcontent">
+                <h1>Perfiles de las personas usuarias de AprendizUp</h1>
+                <p>Para conocer la forma en que las personas usuarias interactuan con la plataforma y el sistema AprendizUp, selecciona uno de los perfiles en el menú lateral.</p>
+            </div>
+
+
+            <div id="Estudiante" class="tabcontent">
+                <h1>Si eres estudiante:</h1>
+                <h4>-Solo tienes un perfil de persona usuaria para explorar recursos en la plataforma.-</h4>
+                <ul>
+                    <p><li>Accedes a la plataforma educativa AprendizUp, a través de <a href="https://mochiladigital.mep.go.cr/app/" target="_blank"><b>Mochila Digital</b></a>,
+                        inicias sesión ingresando tus credenciales institucionales (<b>dirección de correo electrónico y contraseña</b>).</li></p>
+                    <li>En la interfaz de la plataforma encuentras un buscador con 3 difrentes filtros.</li>
+                        <ul> <li>Asignatura</li><li>Nivel</li><li>Palabras de búsqueda</li> </ul>
+                     <p><li>Seleccionas las opciones en cada filtro y la plataforma te muestra el catálogo de recursos para que los explores.</li></p>
+                </ul>
+                
+            </div>
+
+
+            <div id="Docente" class="tabcontent">
+                <h1>Si eres docente:</h1>
+                <h4>-Tienes dos opciones-</h4>
+                <div class="submenu-buttons">
+                    <button onclick="showSubInfo('Docente', 'planeamiento')">Explorador de recursos</button>
+                    <button onclick="showSubInfo('Docente', 'capacitacion')">Gestor de recursos</button>
+                </div>
+                <div id="subinfo-Asesor" class="sub-display">
+                   <p class="placeholder-text">Seleccione una opción para ver los detalles.</p>
+                </div>
+            </div>
+
+
+            <div id="Asesor" class="tabcontent">
+                <h1>Si eres asesor o asesora</h1>
+                <h4>-Tienes tres opciones:</h4>
+
+                <div class="submenu-buttons">
+                    <button onclick="showSubInfo('Asesor', 'gestion')">Explorador de recursos</button>
+                    <button onclick="showSubInfo('Asesor', 'recursos')">Gestor de recursos</button>
+                    <button onclick="showSubInfo('Asesor', 'calendario')">Integrante equipo AprendizUp</button>
+                </div>
+                <div id="subinfo-Asesor" class="sub-display">
+                   <p class="placeholder-text">Seleccione una opción para ver los detalles.</p>
+                </div>
+            </div>
+
+
+            <div id="Equipo" class="tabcontent">
+                <h3>Perfil: Equipo AprendizUp</h3>
+                <div class="submenu-buttons">
+                    <button onclick="showSubInfo('Equipo', 'mision')">Misión</button>
+                    <button onclick="showSubInfo('Equipo', 'contacto')">Contacto</button>
+                </div>
+                <div id="subinfo-Asesor" class="sub-display">
+                   <p class="placeholder-text">Seleccione una opción para ver los detalles.</p>
+                </div>
+            </div>
+
+
+        </section>
+    </div>
+</main>-->
+
+     <footer class="main-footer">
+        <p>CC-BY-NC-SA 2026 Departamento de Gestión y Producción de Recursos <a href="mailto:gespro@mep.go.cr?subject=Asunto%20mundo&body=Mensaje%20como%20es">gespro@mep.go.cr</a> | Descubre más recursos en <a href="https://mochiladigital.mep.go.cr/app/" target="_blank" rel="noopener noreferrer">Mochila Digital</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
